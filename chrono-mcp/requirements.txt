@@ -1,0 +1,4 @@
+fastmcp
+pydantic-settings
+recognizers-text-date-time
+emoji==1.7.0
